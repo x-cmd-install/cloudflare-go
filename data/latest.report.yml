@@ -7,7 +7,7 @@ about:
   latestVersion: "v7.15.0"
   latestRelease: "v7.15.0"
   latestPrerelease: "v2.0.0-beta.17"
-  collectedAt: 2026-12-01T17:24:02Z
+  collectedAt: 2026-12-02T22:42:41Z
 timeline:
   created: 2015-12-03
   lastCommit: 2026-11-10
@@ -15,12 +15,12 @@ timeline:
   lastRelease: 2026-11-10
   lastPrerelease: 2024-04-02
 popularity:
-  star: 2128
+  star: 2129
   watcher: 50
   fork: 781
   release: 222
   contributor: 86
-  pullRequest: 3950
+  pullRequest: 3951
   issue: 424
 language:
   Go: 53172609
@@ -29,63 +29,63 @@ language:
 totalBytes: 55022133
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 2
     mergedPR: 2
-    openPR: 3
+    openPR: 4
     closedIssue: 0
     openIssue: 2
     commit: 2
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 4
     mergedPR: 4
-    openPR: 4
+    openPR: 5
     closedIssue: 11
     openIssue: 5
     commit: 21
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 8
     mergedPR: 9
-    openPR: 4
+    openPR: 5
     closedIssue: 17
     openIssue: 5
     commit: 57
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 14
     mergedPR: 25
-    openPR: 5
+    openPR: 6
     closedIssue: 20
     openIssue: 6
     commit: 225
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 26
     mergedPR: 90
-    openPR: 5
+    openPR: 6
     closedIssue: 30
     openIssue: 10
     commit: 586
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 47
-    mergedPR: 508
-    openPR: 5
+    mergedPR: 506
+    openPR: 6
     closedIssue: 62
     openIssue: 12
-    commit: 3056
+    commit: 3053
 total:
   release: 222
   mergedPR: 3699
-  openPR: 5
+  openPR: 6
   closedIssue: 412
   openIssue: 12
   commit: 6092
 ---
 path: /home/runner/.x-repo/github.com/cloudflare/cloudflare-go
-collectedAt: 2026-12-01T17:24:22Z
+collectedAt: 2026-12-02T22:43:03Z
 loc:
   Go:
     code: 830305
