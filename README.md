@@ -14,15 +14,15 @@ x install cloudflare-go
 
 ## Code insight
 
-Total: **831,500** lines of code across **2400** files in the top 5 languages.
+Total: **847,396** lines of code across **2422** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 830,305 | 216,494 | 155,339 | 2249 |
-| Bash | 1,090 | 16 | 42 | 6 |
+| Go | 846,191 | 222,195 | 158,321 | 2269 |
+| Bash | 1,100 | 16 | 42 | 6 |
 | Json | 67 | 0 | 0 | 1 |
 | Sh | 38 | 1 | 11 | 1 |
-| Markdown | 0 | 15,332 | 6,724 | 143 |
+| Markdown | 0 | 15,866 | 6,930 | 145 |
 
 ## OpenSSF Scorecard
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v7.15.0` (2026-11-10)
-- **Last commit**: 2026-11-10
+- **Latest**: `v7.16.0` (2026-12-02)
+- **Last commit**: 2026-12-02
 
 ## Popularity
 
-- **Stars**: 2,129 · **Forks**: 781 · **Open issues**: 424 · **Contributors**: 86
+- **Stars**: 2,130 · **Forks**: 782 · **Open issues**: 425 · **Contributors**: 86
 
 ## Totals (cumulative)
 
-- **Releases**: 222 · **Merged PRs**: 3699 · **Open PRs**: 6 · **Closed issues**: 412 · **Open issues**: 12 · **Commits**: 6092
+- **Releases**: 223 · **Merged PRs**: 3700 · **Open PRs**: 5 · **Closed issues**: 412 · **Open issues**: 13 · **Commits**: 6094
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 2 | 2 | 4 | 0 | 2 | 2 |
-| last60d | 2026-10-03 | 4 | 4 | 5 | 11 | 5 | 21 |
-| 90d | 2026-09-03 | 8 | 9 | 5 | 17 | 5 | 57 |
-| last180d | 2026-06-05 | 14 | 25 | 6 | 20 | 6 | 225 |
-| 360d | 2025-12-07 | 26 | 90 | 6 | 30 | 10 | 586 |
-| last720d | 2024-12-12 | 47 | 506 | 6 | 62 | 12 | 3053 |
+| 30d | 2026-11-04 | 3 | 3 | 3 | 0 | 3 | 3 |
+| last60d | 2026-10-05 | 5 | 5 | 4 | 11 | 6 | 22 |
+| 90d | 2026-09-05 | 8 | 9 | 4 | 17 | 6 | 58 |
+| last180d | 2026-06-07 | 15 | 26 | 5 | 20 | 7 | 226 |
+| 360d | 2025-12-09 | 27 | 90 | 5 | 30 | 11 | 587 |
+| last720d | 2024-12-14 | 48 | 500 | 5 | 62 | 13 | 3046 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cloudflare-go lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T22:43:07Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T03:17:00Z._
