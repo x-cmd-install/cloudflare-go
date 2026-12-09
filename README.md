@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,130 · **Forks**: 782 · **Open issues**: 425 · **Contributors**: 85
+- **Stars**: 2,131 · **Forks**: 783 · **Open issues**: 427 · **Contributors**: 85
 
 ## Totals (cumulative)
 
-- **Releases**: 223 · **Merged PRs**: 3700 · **Open PRs**: 5 · **Closed issues**: 412 · **Open issues**: 13 · **Commits**: 6094
+- **Releases**: 223 · **Merged PRs**: 3700 · **Open PRs**: 6 · **Closed issues**: 412 · **Open issues**: 15 · **Commits**: 6094
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 2 | 1 | 3 | 0 | 3 | 1 |
-| last60d | 2026-10-09 | 5 | 4 | 4 | 11 | 5 | 18 |
-| 90d | 2026-09-09 | 8 | 9 | 4 | 17 | 6 | 57 |
-| last180d | 2026-06-11 | 14 | 21 | 5 | 20 | 7 | 182 |
-| 360d | 2025-12-13 | 27 | 90 | 5 | 29 | 11 | 581 |
-| last720d | 2024-12-18 | 48 | 479 | 5 | 62 | 13 | 3036 |
+| 30d | 2026-11-09 | 2 | 1 | 4 | 0 | 5 | 1 |
+| last60d | 2026-10-10 | 5 | 4 | 5 | 11 | 7 | 18 |
+| 90d | 2026-09-10 | 8 | 9 | 5 | 17 | 8 | 57 |
+| last180d | 2026-06-12 | 14 | 21 | 6 | 20 | 9 | 182 |
+| 360d | 2025-12-14 | 27 | 90 | 6 | 29 | 13 | 581 |
+| last720d | 2024-12-19 | 47 | 474 | 6 | 61 | 15 | 3029 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cloudflare-go lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:28:08Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T11:32:30Z._
