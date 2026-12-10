@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,131 · **Forks**: 783 · **Open issues**: 427 · **Contributors**: 85
+- **Stars**: 2,131 · **Forks**: 783 · **Open issues**: 427 · **Contributors**: 84
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 2 | 1 | 4 | 0 | 5 | 1 |
-| last60d | 2026-10-10 | 5 | 4 | 5 | 11 | 7 | 18 |
-| 90d | 2026-09-10 | 8 | 9 | 5 | 17 | 8 | 57 |
-| last180d | 2026-06-12 | 14 | 21 | 6 | 20 | 9 | 182 |
-| 360d | 2025-12-14 | 27 | 90 | 6 | 29 | 13 | 581 |
-| last720d | 2024-12-19 | 47 | 474 | 6 | 61 | 15 | 3029 |
+| 30d | 2026-11-10 | 2 | 1 | 4 | 0 | 5 | 1 |
+| last60d | 2026-10-11 | 5 | 4 | 5 | 11 | 7 | 18 |
+| 90d | 2026-09-11 | 8 | 9 | 5 | 17 | 8 | 57 |
+| last180d | 2026-06-13 | 14 | 21 | 6 | 19 | 9 | 182 |
+| 360d | 2025-12-15 | 27 | 90 | 6 | 29 | 13 | 581 |
+| last720d | 2024-12-20 | 47 | 474 | 6 | 61 | 15 | 3022 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cloudflare-go lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:32:30Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:18:19Z._
