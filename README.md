@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 1 | 1 | 5 | 0 | 3 | 1 |
-| last60d | 2026-10-25 | 3 | 3 | 6 | 0 | 5 | 9 |
-| 90d | 2026-09-25 | 7 | 6 | 7 | 16 | 8 | 40 |
-| last180d | 2026-06-27 | 13 | 15 | 7 | 19 | 9 | 129 |
-| 360d | 2025-12-29 | 26 | 89 | 8 | 29 | 13 | 574 |
-| last720d | 2025-01-03 | 46 | 459 | 8 | 61 | 15 | 3015 |
+| 30d | 2026-11-26 | 1 | 1 | 5 | 0 | 3 | 1 |
+| last60d | 2026-10-27 | 3 | 3 | 6 | 0 | 5 | 9 |
+| 90d | 2026-09-27 | 6 | 6 | 7 | 11 | 8 | 40 |
+| last180d | 2026-06-29 | 13 | 15 | 7 | 19 | 9 | 129 |
+| 360d | 2025-12-31 | 26 | 89 | 8 | 29 | 13 | 574 |
+| last720d | 2025-01-05 | 46 | 458 | 8 | 61 | 15 | 3007 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for cloudflare-go lives in the [x-cmd/install](https://github.c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:05:57Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T05:54:31Z._
